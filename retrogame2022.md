@@ -1,12 +1,12 @@
 買ったレトロゲーム全部クリアする(xx/xx)
 
-## FC
+## FC 28
 
 - [ ] doraemon 
 - [ ] doraemon 
 - [ ] doraemon 
 - [ ] doraemon 
 
-## GB
+## GB 4
 
-## SFC
+## SFC 24
