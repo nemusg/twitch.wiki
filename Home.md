@@ -1,3 +1,3 @@
 Welcome to the twitch wiki!
 
-[retrogame2022]
+[[retrogame2022]]
