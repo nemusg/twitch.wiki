@@ -2,18 +2,18 @@
 
 ## FC 28
 
-- [X] 突然！マッチョマン 2022/6/18クリア（2日）
-- [ ] 火の鳥 鳳凰編 我王の冒険 **murmur2000 さんリクエスト**
+- [X] 突然！マッチョマン `2022/6/18クリア（2日）`
+- [ ] 火の鳥 鳳凰編 我王の冒険 `murmur2000 さんリクエスト`
 - [ ] グーニーズ
 - [ ] ゲゲゲの鬼太郎 妖怪大魔境
 - [ ] セクロス
 - [ ] ソンソン
 - [ ] テグザー
-- [ ] ドラえもん [SRC](https://www.speedrun.com/doraemon)
+- [ ] ドラえもん [`SRC`](https://www.speedrun.com/doraemon)
 - [ ] 本将棋 内藤九段将棋秘伝
 - [ ] マッハライダー
 - [ ] ワイワイワールド2
-- [ ] ミッキーの不思議の国の大冒険 [SRC](https://www.speedrun.com/mousecapade)
+- [ ] ミッキーの不思議の国の大冒険 [`SRC`](https://www.speedrun.com/mousecapade)
 - [ ] キテレツ大百科
 - [ ] 迷宮組曲
 - [ ] スーパーチャイニーズ
@@ -22,19 +22,19 @@
 
 ## GB 5
 
-- [X] ドラえもんカート2 2022/6/11クリア（3日）
+- [X] ドラえもんカート2 `2022/6/11クリア（3日）`
 - [ ] モンスターファームバトルカードGB
 - [ ] ドラゴンクエストモンスターズ テリーのワンダーランド
 - [ ] 筋肉番付
-- [ ] 風来のシレンGB2 砂漠の魔城 ※[ふしチャレ](https://mysrtafes.com/event/challenge)対象
+- [ ] 風来のシレンGB2 砂漠の魔城 [`ふしチャレ対象`](https://mysrtafes.com/event/challenge)
 
 ## GBA 4
 
 - [ ] ファイナルファンタジー1・2アドバンス
-<!-- - [ ] ファイナルファンタジー6アドバンス -->
 - [ ] 高橋名人の冒険島
 - [ ] がんばれゴエモン！からくり道中
 - [ ] MOTHER3
+<!-- - [ ] ファイナルファンタジー6アドバンス -->
 
 ## SFC 24
 
@@ -43,7 +43,7 @@
 - [ ] ドラゴンクエスト3
 - [ ] ドラゴンクエスト5
 - [ ] ドラゴンクエスト6
-- [ ] トルネコの大冒険 [SRC](https://www.speedrun.com/tornekosgreatadventure) ※[ふしチャレ](https://mysrtafes.com/event/challenge)対象
+- [ ] トルネコの大冒険 [`SRC`](https://www.speedrun.com/tornekosgreatadventure) [`ふしチャレ対象`](https://mysrtafes.com/event/challenge)
 - [ ] ファイナルファンタジー4
 - [ ] ファイナルファンタジー5
 - [ ] ファイナルファンタジー6
