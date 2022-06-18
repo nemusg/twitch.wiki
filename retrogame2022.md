@@ -15,7 +15,7 @@
 1. [ ] ドラえもん [`SRC`](https://www.speedrun.com/doraemon)
 1. [ ] 本将棋 内藤九段将棋秘伝
 1. [ ] マッハライダー
-1. [ ] ワイワイワールド2
+1. [X] ワイワイワールド2 [`2022/6/12クリア（1日）`](https://www.twitch.tv/videos/1507289075)
 1. [ ] ミッキーの不思議の国の大冒険 [`SRC`](https://www.speedrun.com/mousecapade)
 1. [ ] キテレツ大百科
 1. [ ] 迷宮組曲
