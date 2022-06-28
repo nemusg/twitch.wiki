@@ -1,3 +1,10 @@
+## 顔のみ素材
+
+顔というかボール
+![IMG_1173](https://user-images.githubusercontent.com/13298452/176179991-269e354f-1013-45b3-9f63-4fc20924abcf.PNG)
+
+## 全身素材
+
 ![Super Animal Royale Screenshot 2022 06 28 - 16 23 46 32](https://user-images.githubusercontent.com/13298452/176118903-02ed7de4-39b7-4b7d-a421-38142ff2e1ce.png)
 ![Super Animal Royale Screenshot 2022 06 28 - 16 23 49 77](https://user-images.githubusercontent.com/13298452/176118934-6238329d-7465-49c4-88db-3246c0ed1229.png)
 ![Super Animal Royale Screenshot 2022 06 28 - 16 23 56 02](https://user-images.githubusercontent.com/13298452/176118951-0e408fb8-fffb-41ea-89de-0ad90a0d0fd0.png)
