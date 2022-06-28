@@ -1,6 +1,6 @@
 ## 顔のみ素材
 
-顔というかボール
+顔というかボール<br>
 ![IMG_1173](https://user-images.githubusercontent.com/13298452/176179991-269e354f-1013-45b3-9f63-4fc20924abcf.PNG)
 
 ## 全身素材
