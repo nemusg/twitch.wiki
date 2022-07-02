@@ -12,12 +12,19 @@
 ![Super Animal Royale Screenshot 2022 06 28 - 16 23 56 02](https://user-images.githubusercontent.com/13298452/176118951-0e408fb8-fffb-41ea-89de-0ad90a0d0fd0.png)
 ![Super Animal Royale Screenshot 2022 06 28 - 16 24 13 86](https://user-images.githubusercontent.com/13298452/176118998-b8903967-9f02-48de-b904-be874bf4eca7.png)
 
+## 手榴弾素材
+
+![rapture_20220702215035](https://user-images.githubusercontent.com/13298452/177001583-5960f0ea-6c13-4252-9a35-f7b756de9f61.png)
+
+
 ## 依頼内容
 
 - はつしおさん
   - ![rapture_20220628164102](https://user-images.githubusercontent.com/13298452/176443474-3ebd329e-bf13-4229-8ca2-7e61b6d25e3f.png)
 - のここさん
-
+  - 画像提出のみ
+- けーぴさん
+  - 描いてほしいキャラ：アイコンのキツネ・お手に持たせたいモノ：手榴弾・サーフボードの色：おまかせ
 
 ## リンク
 
