@@ -37,11 +37,11 @@ SuperAnimalRoyaleというゲームで選択できる[数百種類のアニマ�
 
 ## リンク
 
-- ここりん : 
-- けーぴ：https://www.twitch.tv/keeeepi
-- ゆきんこ：https://www.twitch.tv/yukinko_rav
-- くまのくずよ：https://www.twitch.tv/kuzuyo914
-- はつしお：https://www.twitch.tv/Hatsushio
-- パステロニトロ：https://www.twitch.tv/v2_nitro
-- すっちー:https://www.twitch.tv/schmugimaru
-- のここ:https://www.twitch.tv/017ri_
+- ここりんさん : https://www.twitch.tv/cocorinn_v
+- けーぴさん ：https://www.twitch.tv/keeeepi
+- ゆきんこさん：https://www.twitch.tv/yukinko_rav
+- くまのくずよさん：https://www.twitch.tv/kuzuyo914
+- はつしおさん ：https://www.twitch.tv/Hatsushio
+- パステロニトロさん：https://www.twitch.tv/v2_nitro
+- すっちーさん :https://www.twitch.tv/schmugimaru
+- のここさん : [https://www.twitch.tv/017ri_](https://www.twitch.tv/017ri_)
