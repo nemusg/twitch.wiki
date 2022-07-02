@@ -6,6 +6,11 @@ SuperAnimalRoyaleというゲームで選択できる[数百種類のアニマ�
 顔というかボール<br>
 ![IMG_1173](https://user-images.githubusercontent.com/13298452/176179991-269e354f-1013-45b3-9f63-4fc20924abcf.PNG)
 
+## 手榴弾素材
+
+![rapture_20220702215035](https://user-images.githubusercontent.com/13298452/177001583-5960f0ea-6c13-4252-9a35-f7b756de9f61.png)
+
+
 ## 全身素材
 
 ![Super Animal Royale Screenshot 2022 06 28 - 16 23 46 32](https://user-images.githubusercontent.com/13298452/176118903-02ed7de4-39b7-4b7d-a421-38142ff2e1ce.png)
@@ -13,9 +18,6 @@ SuperAnimalRoyaleというゲームで選択できる[数百種類のアニマ�
 ![Super Animal Royale Screenshot 2022 06 28 - 16 23 56 02](https://user-images.githubusercontent.com/13298452/176118951-0e408fb8-fffb-41ea-89de-0ad90a0d0fd0.png)
 ![Super Animal Royale Screenshot 2022 06 28 - 16 24 13 86](https://user-images.githubusercontent.com/13298452/176118998-b8903967-9f02-48de-b904-be874bf4eca7.png)
 
-## 手榴弾素材
-
-![rapture_20220702215035](https://user-images.githubusercontent.com/13298452/177001583-5960f0ea-6c13-4252-9a35-f7b756de9f61.png)
 
 
 ## 依頼内容
