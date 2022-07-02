@@ -1,4 +1,5 @@
 ここりんさんのサーフィン企画依頼用
+SuperAnimalRoyaleというゲームで選択できる[数百種類のアニマル](https://animalroyale.fandom.com/wiki/Animals)の1つです
 
 ## 顔のみ素材
 
