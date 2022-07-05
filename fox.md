@@ -6,6 +6,9 @@ SuperAnimalRoyaleというゲームで選択できる[数百種類のアニマ�
 顔というかボール<br>
 ![IMG_1173](https://user-images.githubusercontent.com/13298452/176179991-269e354f-1013-45b3-9f63-4fc20924abcf.PNG)
 
+![rapture_20220705131021](https://user-images.githubusercontent.com/13298452/177248007-7d7c8d19-9460-466c-a1d3-9c4422a6110b.png)
+
+
 ## 手榴弾素材
 
 ![rapture_20220702215035](https://user-images.githubusercontent.com/13298452/177001583-5960f0ea-6c13-4252-9a35-f7b756de9f61.png)
