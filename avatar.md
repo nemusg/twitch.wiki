@@ -1,1 +1,16 @@
 avaterの仕様を書くところ
+
+顔
+
+![IMG_0958](https://user-images.githubusercontent.com/13298452/177247950-e1eed7b0-90c8-4207-bc1a-db5f5d52e20a.JPG)
+![kubi](https://user-images.githubusercontent.com/13298452/177247829-097d992e-275f-4ce8-b99a-2d7018651fbf.png)
+
+
+装飾
+
+![rapture_20220705131021](https://user-images.githubusercontent.com/13298452/177247792-e7b85a31-cc9d-44f7-a152-9f8926dadd5e.png)
+
+
+全身
+
+![IMG_0961](https://user-images.githubusercontent.com/13298452/177247866-891c74b1-50d6-4fe2-b22d-85170f61ff57.JPEG)
