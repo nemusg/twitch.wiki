@@ -9,8 +9,7 @@ avaterの仕様を書くところ
 装飾つき（頭ふりふり企画用）
 
 ![IMG_0022](https://user-images.githubusercontent.com/13298452/178628504-8a2d6f0a-fd98-4b1d-b5b4-acff8e3f1461.JPG)
-![rapture_20220705131021](https://user-images.githubusercontent.com/13298452/177247792-e7b85a31-cc9d-44f7-a152-9f8926dadd5e.png)
-
+![icon-nobg](https://user-images.githubusercontent.com/13298452/178780818-8216686c-d766-4df2-be52-1c065d47ec15.png)
 
 全身
 
