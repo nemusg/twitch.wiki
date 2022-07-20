@@ -17,7 +17,7 @@ avaterの仕様を書くところ
 
 ## 作成いただいたもの
 
-くまのくずよさん
+[くまのくずよ](https://www.twitch.tv/kuzuyo914)さん
 ![900](https://user-images.githubusercontent.com/13298452/179868977-2e09660c-74ab-47ea-b9bc-6dd183b34f9e.png)
 
 
