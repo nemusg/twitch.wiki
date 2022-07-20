@@ -1,9 +1,8 @@
-avaterの仕様を書くところ
+## avaterの仕様を書くところ
 
 顔
 
 ![IMG_0958](https://user-images.githubusercontent.com/13298452/177247950-e1eed7b0-90c8-4207-bc1a-db5f5d52e20a.JPG)
-![kubi](https://user-images.githubusercontent.com/13298452/177247829-097d992e-275f-4ce8-b99a-2d7018651fbf.png)
 
 
 装飾つき（頭ふりふり企画用）
@@ -17,7 +16,10 @@ avaterの仕様を書くところ
 
 ## 作成いただいたもの
 
-[くまのくずよ](https://www.twitch.tv/kuzuyo914)さん
+[ここりん君](https://www.twitch.tv/cocorinn_v)さん<br>
+![kubi](https://user-images.githubusercontent.com/13298452/177247829-097d992e-275f-4ce8-b99a-2d7018651fbf.png)
+
+[くまのくずよ](https://www.twitch.tv/kuzuyo914)さん<br>
 ![900](https://user-images.githubusercontent.com/13298452/179868977-2e09660c-74ab-47ea-b9bc-6dd183b34f9e.png)
 
 
