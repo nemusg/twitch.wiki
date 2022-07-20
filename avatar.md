@@ -14,3 +14,10 @@ avaterの仕様を書くところ
 全身
 
 ![IMG_0961](https://user-images.githubusercontent.com/13298452/177247866-891c74b1-50d6-4fe2-b22d-85170f61ff57.JPEG)
+
+## 作成いただいたもの
+
+くまのくずよさん
+![900](https://user-images.githubusercontent.com/13298452/179868977-2e09660c-74ab-47ea-b9bc-6dd183b34f9e.png)
+
+
