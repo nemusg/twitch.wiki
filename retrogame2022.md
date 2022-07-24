@@ -65,7 +65,7 @@ FC GB GBA SFC Switch
 1. [ ] ドラゴンクエスト5
 1. [ ] ドラゴンクエスト6
 1. [X] トルネコの大冒険 [`SRC`](https://www.speedrun.com/tornekosgreatadventure) [`ふしチャレ対象`](https://mysrtafes.com/event/challenge)
-1. [ ] ファイナルファンタジー4
+1. [X] ファイナルファンタジー4 [`2022/7/24クリア（5日）`](https://www.twitch.tv/videos/1540979625)
 1. [ ] ファイナルファンタジー5
 1. [ ] ファイナルファンタジー6
 1. [X] 風来のシレン [`ダイジェスト`](https://www.twitch.tv/videos/1520132746)
