@@ -1,6 +1,6 @@
 # 買ったレトロゲーム全部クリアする 16/85
 
-FC GB GBA SFC Switch
+FC GB GBA SFC Switch<br>
 8+3+1+4+0 / 28+7+8+35+8
 
 
