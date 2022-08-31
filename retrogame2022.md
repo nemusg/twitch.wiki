@@ -1,10 +1,10 @@
-# 買ったレトロゲーム全部クリアする 20/87
+# 買ったレトロゲーム全部クリアする 21/87
 
 FC GB GBA SFC Switch<br>
-11+3+2+4+0 / 30+7+8+35+8
+12+3+2+4+0 / 30+7+8+35+8
 
 
-## FC 11/30
+## FC 12/30
 
 
 1. [X] グーニーズ
@@ -15,7 +15,7 @@ FC GB GBA SFC Switch<br>
 1. [X] ドラえもん [`SRC`](https://www.speedrun.com/doraemon)
 1. [ ] 本将棋 内藤九段将棋秘伝
 1. [ ] マッハライダー
-1. [ ] ミッキーの不思議の国の大冒険 [`SRC`](https://www.speedrun.com/mousecapade)
+1. [X] ミッキーの不思議の国の大冒険 [`SRC`](https://www.speedrun.com/mousecapade)
 1. [ ] キテレツ大百科
 1. [X] 迷宮組曲 `2022/7/26クリア（2日）`
 1. [X] スーパーチャイニーズ [`2022/8/18一応クリア（2日）`](https://www.twitch.tv/videos/1564663077)
