@@ -14,9 +14,9 @@
 
 
 ## のここさん・花瀬チカさん
-- <img src="https://user-images.githubusercontent.com/13298452/193192196-89e23bd9-f9b6-4161-933b-4be5e7105a87.png" width="40%" />
-- <img src="https://user-images.githubusercontent.com/13298452/193192208-4126a251-bcbf-4ca9-b1c7-167acfad6269.png" width="40%" />
-- <img src="https://user-images.githubusercontent.com/13298452/193192212-0b6a487e-7143-424b-bd56-790b34d9a1cd.png" width="40%" />
+- <img src="https://user-images.githubusercontent.com/13298452/193192196-89e23bd9-f9b6-4161-933b-4be5e7105a87.png" width="100" />
+- <img src="https://user-images.githubusercontent.com/13298452/193192208-4126a251-bcbf-4ca9-b1c7-167acfad6269.png" width="100" />
+- <img src="https://user-images.githubusercontent.com/13298452/193192212-0b6a487e-7143-424b-bd56-790b34d9a1cd.png" width="300" />
 
 <!--
 ## はつしおさん
