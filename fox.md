@@ -1,5 +1,7 @@
 # 割とどこにでもいるキツネ
 
+くまのくずよさんによる命名（？）
+
 ## モモモさん
 - ![透過360](https://user-images.githubusercontent.com/13298452/193191666-5fd014c1-ef29-44ba-82e3-a1b493a2bed3.png)
 - ![E13FBDFC-A9F6-4B0A-99B9-FDDEB1E70DFE](https://user-images.githubusercontent.com/13298452/193191758-d0ac8f45-fb13-4d3f-99c5-d6120af3c495.png)
