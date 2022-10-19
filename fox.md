@@ -2,6 +2,9 @@
 
 くまのくずよさんによる命名（？）
 
+## dancingCatさん
+- ![nemusgHi](https://user-images.githubusercontent.com/13298452/177001717-e9b5581c-d80b-464a-a1bd-e90ca4b15f06.png)
+
 ## モモモさん
 - ![透過360](https://user-images.githubusercontent.com/13298452/193191666-5fd014c1-ef29-44ba-82e3-a1b493a2bed3.png)
 - ![E13FBDFC-A9F6-4B0A-99B9-FDDEB1E70DFE](https://user-images.githubusercontent.com/13298452/193191758-d0ac8f45-fb13-4d3f-99c5-d6120af3c495.png)
@@ -31,7 +34,4 @@
 - ![400numusugi](https://user-images.githubusercontent.com/13298452/193191842-7e0f627a-95b9-4997-b422-73ad13aecf7b.gif)
 -->
 
-<!--
-## dancingCatさん
-- ![nemusgHi](https://user-images.githubusercontent.com/13298452/177001717-e9b5581c-d80b-464a-a1bd-e90ca4b15f06.png)
--->
+
