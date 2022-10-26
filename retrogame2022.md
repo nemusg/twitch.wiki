@@ -1,3 +1,5 @@
+[myGameList(trello)](https://trello.com/b/KtAAIA2N) に統合しました！
+
 # 買ったレトロゲーム全部クリアする 26/98
 
 FC GB GBA SFC Switch<br>
